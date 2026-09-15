@@ -1,7 +1,10 @@
-# Tioluwani Taiwo
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Tiioluwani/Tiioluwani/main/assets/hero.svg" alt="Tioluwani Taiwo — AI/ML engineer, Python developer, and technical writer" width="900" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3400&amp;pause=900&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=780&amp;height=45&amp;lines=Building+agentic+AI+systems;Designing+RAG+and+document+workflows;Writing+docs+developers+can+use" alt="Animated focus areas: agentic AI, RAG workflows, and developer documentation" width="780" />
+</p>
 
-**AI/ML engineer · Python developer · Technical writer**<br>
-Lagos, Nigeria
+<p align="center">Lagos, Nigeria</p>
 
 I build practical AI tools, data applications, and developer documentation. I'm a first-class Engineering graduate (GPA 4.78/5.0) who moved into AI/ML. Alongside my own repositories, I contribute projects to [Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering), an open-source collection of AI applications. My contributions cover agents, RAG, vision, audio, and developer tools.
 

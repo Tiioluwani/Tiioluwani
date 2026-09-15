@@ -1,141 +1,94 @@
-<div align="center">
-
 # Tioluwani Taiwo
 
-<img src="https://readme-typing-svg.herokuapp.com?font=IBM+Plex+Mono&weight=500&size=28&pause=1000&color=C9D1D9&background=00000000&center=true&vCenter=true&width=700&height=60&lines=Tioluwani+Taiwo;ML+%2F+AI+Engineer;Technical+Writer;Python+Developer;Building+agentic+systems" alt="Typing SVG" />
+**AI/ML engineer · Python developer · Technical writer**<br>
+Lagos, Nigeria
 
-**ML / AI Engineer · Technical Writer · Python Developer**
-📍 Lagos, Nigeria
+I build practical AI tools, data applications, and developer documentation. I'm a first-class Engineering graduate (GPA 4.78/5.0) who moved into AI/ML. Alongside my own repositories, I contribute projects to [Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering), an open-source collection of AI applications. My contributions cover agents, RAG, vision, audio, and developer tools.
 
-[Portfolio](https://tioluwani.netlify.app/) · [GitHub](https://github.com/Tiioluwani) · [LinkedIn](https://www.linkedin.com/in/oyedele-tioluwani-ba5a65247) · [Medium](https://tioluwanioyedele542.medium.com/) · [Email](mailto:tioluwanioyedele542@gmail.com)
+[Portfolio](https://tioluwani.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/oyedele-tioluwani-ba5a65247/) · [Technical writing](https://tioluwanioyedele542.medium.com/) · [Email](mailto:tioluwanioyedele542@gmail.com)
 
-</div>
+## Featured work
 
-<br />
+| Project | What you can explore |
+| --- | --- |
+| [CrewAI VectorAI Memory](https://github.com/Tiioluwani/crewai-vectorai-memory) | Python storage backend for CrewAI agent memory, with vector search and scoped user namespaces. |
+| [VectorAI Observability](https://github.com/Tiioluwani/vectorai-observability) | Docker Compose, Prometheus alerts, and a Grafana dashboard for monitoring Actian VectorAI DB. |
+| [PR Review Loop](https://github.com/Tiioluwani/pr-review-loop) | Diff-based AI code review script that routes sensitive changes to human review and prints file-level findings. |
+| [Hyperlocal Weather Map](https://github.com/Tiioluwani/hyperlocal-weather-map-2) | Python application that fetches Xweather data and visualizes observations and forecasts on interactive maps. |
+| [Online Exam System](https://github.com/Tiioluwani/exam-system) | Django exam platform with admin and student roles and Permit.io authorization checks. |
+| [Developer Portfolio](https://github.com/Tiioluwani/Portfolio-project) | Interactive portfolio built with HTML, CSS, and JavaScript, including an article browser and terminal-style interface. |
 
-## About
+## More projects and documentation
 
-First-class Engineering graduate (GPA 4.78/5.0) who pivoted into AI/ML and now ships production-grade agentic systems, RAG pipelines, and multi-agent architectures. Active contributor to [Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering), a ★2.5k+ open-source AI repo. I also write — documenting the systems I build so other engineers can build theirs faster.
+- [Large-scale web scraping companion code](https://github.com/Tiioluwani/large-scale-web-scraping-zenrows-batch) — Python examples for a ZenRows Batch article.
+- [Image Classification](https://github.com/Tiioluwani/Image-Classification) — notebook-based machine learning work.
+- [Hackmamba docs](https://github.com/Tiioluwani/hackmamba-docs) and [Ollama docs](https://github.com/Tiioluwani/ollama-docs) — public MDX documentation repositories.
+- [All public repositories](https://github.com/Tiioluwani?tab=repositories) — the full range of applications, experiments, and documentation work.
 
-I design, implement, and document AI systems end-to-end: no handoffs, no gaps.
+## Open-source AI projects
 
-<br />
+These project additions were submitted through [my pull requests to Hands-On-AI-Engineering](https://github.com/Sumanth077/Hands-On-AI-Engineering/pulls?q=is%3Apr+author%3ATiioluwani+is%3Aclosed). Each link opens the contribution and its review history.
 
-## Focus Areas
+| Project | What it explores |
+| --- | --- |
+| [GraphRAG Knowledge System](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/43) | Local knowledge graph and document retrieval. |
+| [Hybrid RAG System](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/42) | Combines graph and vector retrieval paths. |
+| [YouTube Transcript RAG](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/39) | Transcription, retrieval, and timestamp-linked answers. |
+| [Medical Prescription Digitizer](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/37) | Vision-based extraction with drug-name validation. |
+| [AI Travel Planning Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/36) | Multi-agent trip planning with Google ADK. |
+| [Eagle Eye](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/27) | AI-assisted pull-request review through GitHub and Telegram. |
+| [Daily AI News Digest](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/30) | Collects and ranks AI stories for a daily Telegram digest. |
+| [Multi-Agent Coding Assistant](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/40) | Planner, coder, and reviewer workflow. |
 
-`LLM Agents & Multi-Agent Systems` · `RAG / GraphRAG` · `Vision-Language Models` · `LLM Fine-tuning (LoRA/QLoRA)` · `Model Optimization` · `Prompt Engineering` · `Technical Documentation`
+<details>
+<summary>Explore more contributions across agents, RAG, vision, and audio</summary>
 
-<br />
+### Agents and developer tools
 
-## Selected Projects
+- [Deep Research Assistant](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/119) — research workflow with LangChain Deep Agents, Liner search, and Mistral.
+- [Instagram Post Crew](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/117) — CrewAI multi-agent content pipeline.
+- [Text-to-SQL Inventory Specialist](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/110) — fine-tuned Qwen model for inventory queries.
+- [Email Auto Responder](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/109) — email triage and response agent.
+- [LLM Agri Bot](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/108) — multi-tool farming assistant.
+- [Personal Finance Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/56) — statement analysis with LangChain and SQLite.
+- [AI Debate Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/55) — structured debate workflow with LangGraph and Gradio.
+- [Browser Automation Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/54) — natural-language browser task agent.
+- [LangChain Data Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/52) — conversational queries over a SQLite database.
+- [Travel Planner Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/51) — trip planning with weather and budget context.
+- [Hacker News Newsletter Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/46) — article collection and generated newsletter.
+- [Smolagents Code Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/41) — code-executing agent with Hugging Face smolagents.
+- [CartMate Customer Support Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/38) — customer support with persistent memory.
+- [Agentic Form Filler](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/29) — document-aware form completion workflow.
 
-| Project | What it does |
-|---|---|
-| **Eagle Eye** | Telegram-triggered PR review agent (OpenClaw · MiniMax M2.7 · GitHub MCP) — flags security bugs in pull requests, never posts a comment without human approval |
-| **GraphRAG Knowledge System** | A fully local implementation of Microsoft's GraphRAG (Mistral · NetworkX · ChromaDB · Ollama · Streamlit) |
-| **Medical Prescription Digitizer** | Parses handwritten prescriptions and validates drugs against RxNorm in real time (Mistral Large 3 Vision · Pydantic · Streamlit) |
-| **AI Travel Planner** | Multi-agent trip planner on Google ADK, with dedicated Flight, Hotel, and Itinerary sub-agents |
-| **YouTube RAG** | Whisper → ChromaDB pipeline that grounds answers to a video with timestamp-level citations |
-| **Daily AI News Digest** | Pulls 92 Karpathy-curated RSS feeds and delivers the top 3 AI stories to Telegram every day at 8AM (MiniMax M2.7) |
+### RAG and document intelligence
 
-More on the [portfolio](https://tioluwani.netlify.app/) — including GLM OCR Pro, Smolagent, InsForge Analytics Dashboard, and the Exam System with Django & Permit.io.
+- [Reasoning RAG](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/53) — cited answers with a live reasoning trace.
+- [Documentation QnA Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/48) — questions over documentation retrieved by URL.
+- [GLM-OCR Pro](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/28) — local document extraction dashboard.
+- [Medical Document Parser](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/47) — structured information from medical images and PDFs.
+- [Image Question Answering](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/45) — visual questions over PDF pages.
+- [Multimodal Weather App](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/44) — map-image interpretation and live weather lookup.
+- [Video Understanding Agent](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/35) — chapter summaries and takeaways from video.
+- [Multilingual Audio Translator](https://github.com/Sumanth077/Hands-On-AI-Engineering/pull/57) — transcription, translation, and speech playback.
 
-<br />
+</details>
 
-## Writing
+## Areas I work in
 
-I write technical content on AI/ML systems, API references, and developer guides — for [Medium](https://tioluwanioyedele542.medium.com/), Hackmamba, Studio HQ, and freeCodeCamp. Docs work spans architecture breakdowns of GenAI systems, LLM agent patterns, and structured API reference sites (Mintlify, Docusaurus, Sphinx).
+**AI engineering:** agent workflows, vector search, machine learning, and model-backed applications.<br>
+**Software:** Python, Django, APIs, data processing, and JavaScript.<br>
+**Developer experience:** technical tutorials, API documentation, and clear project guides.
 
-<br />
+## Writing and experience
 
-## Experience
+I write AI/ML tutorials, API references, and developer guides for [Medium](https://tioluwanioyedele542.medium.com/), Hackmamba, Studio HQ, and freeCodeCamp. My documentation work includes GenAI architecture breakdowns and reference sites built with Mintlify, Docusaurus, and Sphinx.
 
-**AI Engineer & Social Media Manager**, Devable — *Feb 2026–Present*
-Building AI projects for a ★2.5k+ open-source repo; grew the LinkedIn presence from 15k to 43k+ followers in under two months.
+- **AI Engineer & Social Media Manager, Devable** — Feb 2026–present. Build AI projects for Hands-On-AI-Engineering and manage its social media presence.
+- **AI/ML Technical Writer, Hackmamba & Studio HQ** — Oct 2024–present. Write about generative AI architectures and LLM agent patterns.
+- **ML Content Contributor, freeCodeCamp** — Jan 2023–present.
 
-**AI/ML Technical Writer**, Hackmamba & Studio HQ — *Oct 2024–Present*
-Tutorials on generative AI architectures and LLM agent design patterns.
+**Certifications:** MCP: Build Agents with Claude, Cursor, Flowise & n8n (Udemy, 2026); Introducing Generative AI with AWS (Udacity, 2025); Machine Learning (Sololearn, 2022).
 
-**ML Content Contributor**, freeCodeCamp — *Jan 2023–Present*
+**Tools I use:** Python, TypeScript, JavaScript, LangChain, LlamaIndex, Hugging Face, PyTorch, TensorFlow, scikit-learn, Google ADK, Ollama, ChromaDB, FastAPI, Flask, Django, Next.js, Streamlit, Gradio, Docker, AWS, MLflow, Mintlify, Docusaurus, Sphinx, and MDX.
 
-<br />
-
-## Certifications
-
-- MCP: Build Agents with Claude, Cursor, Flowise & n8n — Udemy, May 2026
-- Introducing Generative AI with AWS — Udacity, July 2025
-- Machine Learning — Sololearn, Sept 2022
-
-<br />
-
-## Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=8B949E&labelColor=0D1117)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=8B949E&labelColor=0D1117)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=8B949E&labelColor=0D1117)
-
-**AI & ML**
-
-![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=8B949E&labelColor=0D1117)
-![LlamaIndex](https://img.shields.io/badge/LlamaIndex-161B22?style=flat-square&logoColor=8B949E&labelColor=0D1117)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-161B22?style=flat-square&logo=huggingface&logoColor=8B949E&labelColor=0D1117)
-![PyTorch](https://img.shields.io/badge/PyTorch-161B22?style=flat-square&logo=pytorch&logoColor=8B949E&labelColor=0D1117)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-161B22?style=flat-square&logo=tensorflow&logoColor=8B949E&labelColor=0D1117)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-161B22?style=flat-square&logo=scikit-learn&logoColor=8B949E&labelColor=0D1117)
-![Google ADK](https://img.shields.io/badge/Google_ADK-161B22?style=flat-square&logo=google&logoColor=8B949E&labelColor=0D1117)
-![Ollama](https://img.shields.io/badge/Ollama-161B22?style=flat-square&logoColor=8B949E&labelColor=0D1117)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-161B22?style=flat-square&logoColor=8B949E&labelColor=0D1117)
-
-**Frameworks & Infra**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=8B949E&labelColor=0D1117)
-![Flask](https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=8B949E&labelColor=0D1117)
-![Django](https://img.shields.io/badge/Django-161B22?style=flat-square&logo=django&logoColor=8B949E&labelColor=0D1117)
-![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=8B949E&labelColor=0D1117)
-![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=8B949E&labelColor=0D1117)
-![Gradio](https://img.shields.io/badge/Gradio-161B22?style=flat-square&logoColor=8B949E&labelColor=0D1117)
-![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=8B949E&labelColor=0D1117)
-![AWS](https://img.shields.io/badge/AWS_Bedrock-161B22?style=flat-square&logo=amazonaws&logoColor=8B949E&labelColor=0D1117)
-![MLflow](https://img.shields.io/badge/MLflow-161B22?style=flat-square&logoColor=8B949E&labelColor=0D1117)
-
-**Docs**
-
-![Mintlify](https://img.shields.io/badge/Mintlify-161B22?style=flat-square&logoColor=8B949E&labelColor=0D1117)
-![Docusaurus](https://img.shields.io/badge/Docusaurus-161B22?style=flat-square&logo=docusaurus&logoColor=8B949E&labelColor=0D1117)
-![Sphinx](https://img.shields.io/badge/Sphinx-161B22?style=flat-square&logoColor=8B949E&labelColor=0D1117)
-![MDX](https://img.shields.io/badge/MDX-161B22?style=flat-square&logo=mdx&logoColor=8B949E&labelColor=0D1117)
-
-<br />
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tiioluwani&theme=darkhub&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-
-<table>
-<tr>
-<td><img src="https://github-readme-stats.vercel.app/api?username=Tiioluwani&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" /></td>
-<td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tiioluwani&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" /></td>
-</tr>
-</table>
-
-<img src="https://streak-stats.demolab.com/?user=Tiioluwani&theme=dark&hide_border=true&background=0D1117&ring=8B949E&fire=8B949E&currStreakLabel=C9D1D9" alt="GitHub Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tiioluwani&theme=github-compact&hide_border=true&area=true" alt="Activity Graph" />
-
-</div>
-
-<br />
-
-<div align="center">
-
-Building in the open. Reach out via [email](mailto:tioluwanioyedele542@gmail.com) or [LinkedIn](https://www.linkedin.com/in/oyedele-tioluwani-ba5a65247) — always up for a conversation about agentic systems or good documentation.
-
-</div>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=Tiioluwani&color=gray&style=flat-square&label=profile+views)
-
-</div>
+If you are interested in collaborating on AI applications or developer documentation, [get in touch](mailto:tioluwanioyedele542@gmail.com).
